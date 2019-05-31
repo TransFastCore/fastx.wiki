@@ -6,8 +6,13 @@ Static public IP and open ports are essential!
 
 `sudo apt-get update && sudo apt-get upgrade -y`
 
-3. Go to directory where you have wallet file and change permission of file using command:
-chmod +x TransFast-qt 
+3. Go to directory where you have wallet file, like
+
+`cd Downloads` or `cd TransFast`
+
+and change permission of file using command:
+
+`chmod +x TransFast-qt`
 
 4. Install dependecies for wallet:
 
