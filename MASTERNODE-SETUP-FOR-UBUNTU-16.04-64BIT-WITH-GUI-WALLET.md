@@ -1,6 +1,7 @@
-MASTERNODE SETUP FOR UBUNTU 16.04 64BIT WITH GUI WALLET
+# MASTERNODE SETUP FOR UBUNTU 16.04 64BIT WITH GUI WALLET
 
-Static public IP and open ports are essential!
+**Static public IP and open ports are essential!**
+
 1. Run terminal/console
 2. Paste 
 
