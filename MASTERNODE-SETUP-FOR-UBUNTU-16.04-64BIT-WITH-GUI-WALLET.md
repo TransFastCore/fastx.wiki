@@ -10,6 +10,7 @@ Static public IP and open ports are essential!
 chmod +x TransFast-qt 
 
 4. Install dependecies for wallet:
+
 `sudo apt-get install qt5-default qt5-qmake qtbase5-dev-tools qttools5-dev-tools build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev libssl-dev libdb++-dev libminiupnpc-dev`
 
 5. Now you can run wallet for the first time using command ./TransFast-qt or double-click on file
