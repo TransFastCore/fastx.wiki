@@ -1,4 +1,4 @@
-### MASTERNODE SETUP FOR UBUNTU 16.04 64BIT WITH GUI WALLET
+### Ubuntu 16.04 64Bit GUI Wallet Masternode Setup
 
 **Static public IP and open ports are essential!**
 
