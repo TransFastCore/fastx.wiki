@@ -20,6 +20,7 @@ Let the wallet sync. If it does not sync, close wallet and try again.
 
 What you are searching for is these informations:
 
+
 Masternode deposit address:
 
 Masternode private key:
@@ -29,6 +30,7 @@ Remote IP address and port:
 Valid 5000 FASTX Transaction Hash:
 
 Valid 5000 FASTX Transaction Index:
+
 
 
 3. To find those infos, in wallet go to Help -> Debug Window and select Console tab.
@@ -67,6 +69,7 @@ Then copy-paste to your notepad the alone number (0 or 1), that is called the In
 Fill in the fields:
 
 
+
 Alias: 		(random name of your masternode)
 
 Address:	(IP:Port  example 23.34.32.220:52519)  IP is your remote VPS IP Address, Default Port for TransFast is 52519.
@@ -76,6 +79,7 @@ PrivKey:	Your masternode private key
 TxHash:		Your valid Transaction hash, (the long string clean without the extra stuff)
 
 Output Index:	Your valid transaction index (0 or 1)
+
 
 
 click ok.
