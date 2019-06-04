@@ -184,9 +184,13 @@ You should see "Masternode is Running."
 You don't need to keep you local open now. 
 
 8. Your VPS `./TransFastd masternode status` command should show when it works fine.
+
     "status" : 9,
+
     "pubKeyMasternode" : "yourpubkey",
+
     "notCapableReason" : "Successfully started masternode."
+
 
 
 ### Important!
@@ -195,9 +199,13 @@ DO NOT hit "Start" or "Start all" everytime when you open your local to check of
 
 
 If you get VPS masternode status: 
+
     "status" : 2,
+
     "pubKeyMasternode" : "yourpubkey",
+
     "notCapableReason" : "Could not find suitable coins!"
+
 
 Check masternode 5000 FASTX trasaction if it has minimum 15 confirmations or restart your local wallet , go to Masternodes -> My Masternodes. Press Update, select masternode from list and press Start. Press Update again.
 
