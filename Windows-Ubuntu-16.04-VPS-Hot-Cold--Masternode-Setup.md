@@ -102,7 +102,7 @@ The Local side is done, now we need to setup the VPS:
 
 
 
-### Setting up the remote Kraken Coin Wallet On VPS 
+### Setting up the remote Wallet On VPS 
 
 
 We will be copy-pasting commands one by one in the VPS console. (in Ubuntu console you paste using right click-enter. Ctrl-C and Ctrl-V doesn't work. Selection automatically copies to clipboard also).
