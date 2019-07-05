@@ -114,7 +114,7 @@ We will be copy-pasting commands one by one in the VPS console. (in Ubuntu conso
 
 2. Installing dependencies:
 
-`sudo apt-get -y update && sudo apt-get -y unzip nano install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool`
+`sudo apt-get -y update && sudo apt-get install nano unzip build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool -y`
 
 3. Downloading binary file:
 
