@@ -118,7 +118,7 @@ We will be copy-pasting commands one by one in the VPS console. (in Ubuntu conso
 
 3. Downloading binary file:
 
-`cd && wget https://github.com/TransFastCore/fastx/releases/download/1.0.0.0/TransFast.ubuntu.16.04.zip && unzip TransFast.ubuntu.16.04.zip && rm TransFast-qt`
+`cd && wget https://github.com/TransFastCore/fastx/releases/download/1.1.0.0/TransFast.ubuntu.16.04.zip && unzip TransFast.ubuntu.16.04.zip && rm TransFast-qt`
 
 4. Now you can Start your VPS masternode:
 
@@ -136,25 +136,25 @@ You can use the password it suggests, or use another one you choose.
 
 Paste and edit some lines with your info:
 
-rpcuser=(yourrandomuser)
+`rpcuser=(yourrandomuser)`
 
-rpcpassword=(yourrandompassword)
+`rpcpassword=(yourrandompassword)`
 
-rpcallowip=127.0.0.1
+`rpcallowip=127.0.0.1`
 
-listen=1
+`listen=1`
 
-server=1
+`server=1`
 
-daemon=1
+`daemon=1`
 
-maxconnections=256
+`maxconnections=256`
 
-masternode=1
+`masternode=1`
 
-masternodeprivkey=(from local wallet)
+`masternodeprivkey=(from local wallet)`
 
-externalip=(public IP of VPS)
+`externalip=(public IP of VPS)`
 
 
 Save (CTRL+O) and exit (CTRL+X).
