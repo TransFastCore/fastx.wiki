@@ -31,11 +31,11 @@ and change permission of file using command:
 
 10. Edit config file TransFast.conf which is located in hidden folder ~/.transfast (to reveal hidden directories use CTRL+H shortcut).  Then paste in the following:
 
-masternode=1
+    masternode=1
 
-masternodeprivkey=(MASTERNODE PRIVKEY)
+    masternodeprivkey=(MASTERNODE PRIVKEY)
 
-externalip=(your public IP)
+    externalip=(your public IP)
 
 
 11. Now save and close the config file.
